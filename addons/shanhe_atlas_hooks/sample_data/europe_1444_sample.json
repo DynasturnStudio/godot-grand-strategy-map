@@ -48,7 +48,8 @@
         105,
         106
       ],
-      "cap": 1
+      "cap": 1,
+      "note": "Royal capital of France on the Seine."
     },
     {
       "id": 102,
@@ -80,7 +81,8 @@
         103,
         107,
         201
-      ]
+      ],
+      "note": "Seat of English rule in Normandy."
     },
     {
       "id": 103,
@@ -110,7 +112,8 @@
       "nb": [
         102,
         201
-      ]
+      ],
+      "note": "Lower Normandy garrison under English control."
     },
     {
       "id": 104,
@@ -173,7 +176,8 @@
         106,
         110
       ],
-      "cap": 1
+      "cap": 1,
+      "note": "Ducal capital of Burgundy."
     },
     {
       "id": 106,
@@ -298,7 +302,8 @@
       "nb": [
         201
       ],
-      "cap": 1
+      "cap": 1,
+      "note": "Seat of the English crown on the Thames."
     },
     {
       "id": 110,

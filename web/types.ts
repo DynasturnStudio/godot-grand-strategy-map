@@ -12,6 +12,7 @@ export interface Province {
   goods?: string;
   dev?: [number, number, number];
   terrain?: string;
+  note?: string;
   km2: number;
   cx: number;
   cy: number;

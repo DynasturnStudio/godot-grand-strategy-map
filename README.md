@@ -1,80 +1,91 @@
-# Grand Strategy Map Gameplay Hooks for Godot 4 & TypeScript (1444 Starter)
+# Grand Strategy Map Gameplay Hooks for Godot 4 & TypeScript
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-d4af66.svg)](LICENSE)
 [![Engine: Godot 4](https://img.shields.io/badge/Godot-4.x%20(Forward%2B)-478cbf.svg)](addons/shanhe_atlas_hooks/plugin.cfg)
 [![Live WebGL2 Demo](https://img.shields.io/badge/Live%20Demo-1%2C045%20Provinces-2f855a.svg)](https://atlas.dynasturn.com/demo/)
-[![YouTube 32s Showcase](https://img.shields.io/badge/YouTube-32s%20Engine%20Footage-c4302b.svg)](https://www.youtube.com/watch?v=Wf7H8ew99_4)
+[![YouTube 32s Footage](https://img.shields.io/badge/YouTube-32s%20Engine%20Footage-c4302b.svg)](https://www.youtube.com/watch?v=Wf7H8ew99_4)
 
-> **MIT open-source Godot 4 addon + mirrored TypeScript hooks** for Paradox-style grand strategy province maps: BFS land pathfinding, military-access routing, shared-border queries, runtime province transfer, and live realm totals — bundled with a 10-province **1444 Western Europe** sample dataset.
+> **MIT-licensed Godot 4 addon + mirrored TypeScript province-graph hooks and era-agnostic scenario patcher** for grand strategy prototypes: BFS land pathfinding, shared-border queries, runtime ownership transfers, automatic stale-description checks, and custom era / blank-sandbox resets.
 >
-> Official open-source starter companion to **[Shanhe Atlas · World 1444](https://atlas.dynasturn.com/)** (`1,045` land provinces · `134` sea zones · `183` historical polities · Godot 4 Forward+ & Three.js WebGL2).
+> Open-source companion to **[Shanhe Atlas](https://atlas.dynasturn.com/)**, an **era-agnostic 1,045-province Earth map foundation** for Godot 4 (Forward+) and Three.js WebGL2 (ships with **1444** as the default reference scenario; all political borders, polities, and dates are JSON-driven).
 
 <p align="center">
   <a href="https://atlas.dynasturn.com/demo/">
-    <img src="docs/images/world-1444-godot-showcase.png" alt="Shanhe Atlas World 1444 running natively in Godot 4 Forward+ with 3D parchment relief shading" width="100%">
+    <img src="docs/images/world-1444-godot-showcase.png" alt="Shanhe Atlas running in Godot 4 Forward+ with 3D parchment relief shading" width="100%">
   </a>
 </p>
 
-## Live Links & Full World 1444 Demo
+## Live Links & Technical Reference
 
 | Resource | Link |
 | --- | --- |
-| **Free Browser WebGL2 Demo (all 1,045 provinces, 6 map modes)** | https://atlas.dynasturn.com/demo/ |
+| **Free Browser WebGL2 Demo (1,045 provinces, 6 map modes)** | https://atlas.dynasturn.com/demo/ |
 | **32-Second Real Engine Footage (YouTube HD)** | https://www.youtube.com/watch?v=Wf7H8ew99_4 |
-| **Full World 1444 Dual-Engine Kit (itch.io · $9.90 one-time)** | https://dynasturn.itch.io/shanhe-atlas |
-| **中文微信 / 支付宝一次买断（爱发电 · ¥60）** | https://afdian.com/item/a85dee4efad811f18f9e52540083324c |
-| **For AI Agents Technical Spec & JSON Catalog** | https://atlas.dynasturn.com/for-agents/ · [`catalog.json`](https://atlas.dynasturn.com/catalog.json) |
+| **Technical Reference, File Inventory & Known Boundaries** | https://atlas.dynasturn.com/for-agents/ · [`catalog.json`](https://atlas.dynasturn.com/catalog.json) |
+| **Full Dual-Engine Kit (itch.io · $9.90 one-time)** | https://dynasturn.itch.io/shanhe-atlas |
+| **中文爱发电一次买断（微信 / 支付宝 · ¥60）** | https://afdian.com/item/a85dee4efad811f18f9e52540083324c |
 
 ---
 
-## Why This Repo Exists (Free MIT Starter vs. Full World 1444 Kit)
+## Scope & Transparency: Free MIT Repo vs. Full Commercial Kit
 
-Writing a province-graph query class (`get_neighbors`, BFS `find_land_path`, `transfer_province`) takes an afternoon — so we ship **the entire `AtlasGameplayHooks` layer right here under MIT** for Godot 4 and TypeScript.
+Writing a province-graph query layer (`get_neighbors`, BFS `find_land_path`, `transfer_province`) or a JSON patch script is straightforward — so the entire `AtlasGameplayHooks` addon, TypeScript mirror, era-switch patcher, and devlog verification tests live here under the MIT license.
 
-What actually eats weeks when building an EU4 / Victoria / Crusader Kings-style game is **cartographic rendering quality and verified global geography**:
-- **3D vertex displacement + fragment-level baked relief / AO parchment shader** (subtle low-saturation wash instead of harsh neon political blobs, paired with a calm vintage ocean and crisp SDF borders).
-- **30° narrow-FOV cartographic camera** tuned so continents read like a tabletop historical atlas rather than a distorted game plane.
-- **1,045 verified land provinces + 134 sea zones + 183 historical 1444 polities** with pixel-exact same-source picking, 6 synced map modes (`Political`, `Terrain`, `Culture`, `Religion`, `Trade Goods`, `Development`), and a bilingual EN/ZH serif ink lettering atlas.
-- **Instant offline JSON scenario patching (`npm run data:patch`)** synced across both Godot 4 and Three.js.
+The optional commercial kit (`Shanhe-Atlas-v2.2.zip`, 109 files, 73.8 MB) is specifically for teams who want to skip weeks of cartographic shader tuning and global province authoring:
+- **Era-Agnostic Physical Earth Base**: 1,045 land provinces, 134 sea zones, elevation heightmap, baked fragment relief/AO parchment shader, SDF coastlines, and pixel-exact ID picking — none of which are hardcoded to 1444. Use the bundled 1444 dataset as-is, clear ownership into a blank Earth sandbox, or load custom polities for any historical or fictional era via JSON patches.
+- **Cartographic Rendering Stack**: 3D vertex elevation displacement + fragment-level relief/AO parchment wash, calm ocean shader, 30° narrow-FOV tabletop camera, and bilingual EN/ZH curved serif ink lettering atlas across 6 synced map modes (`Political`, `Terrain`, `Culture`, `Religion`, `Trade Goods`, `Development`).
+- **Source Protection Note**: To prevent trivial `.pck` unpacking of commercial shaders and terrain data, the Godot 4 source edition and binary `.pak` maps are distributed only inside the commercial archive (not as a standalone compiled `.exe` demo). Evaluate the visual rendering and 6 map modes directly in the free browser WebGL2 demo and 32-second native Godot 4 footage above.
 
-| Capability | This Repo (Free · MIT) | Full [Shanhe Atlas World 1444](https://dynasturn.itch.io/shanhe-atlas) ($9.90 / ¥60) |
+| Capability | This Repo (Free · MIT) | Full [Shanhe Atlas Kit](https://dynasturn.itch.io/shanhe-atlas) ($9.90 / ¥60) |
 | --- | --- | --- |
 | `AtlasGameplayHooks` (GDScript + TypeScript) | Included (MIT) | Included (identical API) |
-| Province / Sea Graph Schema + Offline Tests | 10-province 1444 Europe sample | 1,045 land provinces + 134 sea zones + 183 polities |
+| Era-Agnostic Scenario Patcher + Stale-Note Audit | Included (MIT, `web/scenario_patch.ts`) | Included (`tools/patch-world.mjs` synced across Godot & Web) |
+| Province / Sea Graph Dataset | 10-province 1444 Western Europe sample | 1,045 land provinces + 134 sea zones (1444 default + custom eras) |
 | 3D Relief Parchment Shader + SDF Coastlines + 6 Map Modes | — | Full Godot 4 (Forward+) & Three.js GLSL source |
-| Bilingual EN/ZH Terrain-Anchored Serif Lettering Atlas | — | Full global curved lettering atlas |
-| Instant Scenario Patch CLI (`data:patch`) & `check:agent` | — | Included (`AGENTS.md` + `SKILL.md` + `GODOT.md`) |
+| Bilingual EN/ZH Terrain-Anchored Serif Lettering Atlas | — | Full global curved lettering atlas + rebuild script |
 
 <p align="center">
-  <img src="docs/images/world-1444-political-overview.png" alt="World 1444 1,045-province political map overview" width="100%">
+  <img src="docs/images/world-1444-political-overview.png" alt="1,045-province Earth map overview with 1444 reference scenario" width="100%">
 </p>
+
+---
+
+## Reproducible Verification Tests (Zero Dependencies)
+
+Every rule discussed in our [engineering devlogs](https://atlas.dynasturn.com/devlog/) is runnable locally with Node 22.18+ / Node 24+:
+
+```bash
+node tests/test_hooks.mjs
+node tests/test_devlog_cases.mjs
+```
+
+`tests/test_devlog_cases.mjs` directly verifies:
+1. **8 adjacent land movement checks** (shared borders symmetric, non-adjacent rejected, sea zones rejected, self-moves rejected, sea-barrier pathfinding returns empty).
+2. **Ownership transfer + stale prose `note` audit**: transferring `Rouen` (`ENG -> FRA`) without updating its historical `note` emits an explicit `staleNoteWarnings` item; updating `note` clears the warning.
+3. **Era switch & blank sandbox**: `clearOwners: true` + `addCountries` + `meta.year = 1836` cleanly assigns custom polities (`FRJ`, `BEL`) while leaving unassigned provinces blank.
 
 ---
 
 ## Quick Start — Godot 4 (GDScript)
 
-1. Copy `addons/shanhe_atlas_hooks/` into your Godot 4 project's `res://addons/` folder (or install from Godot Asset Library).
-2. Enable **Shanhe Atlas Gameplay Hooks** under `Project -> Project Settings -> Plugins` (or directly use `class_name AtlasGameplayHooks`).
+1. Copy `addons/shanhe_atlas_hooks/` into your Godot 4 project's `res://addons/` folder (or install from Godot Asset Library once approved).
+2. Enable **Shanhe Atlas Gameplay Hooks** under `Project -> Project Settings -> Plugins` (or reference `class_name AtlasGameplayHooks` directly).
 
 ```gdscript
 var hooks := AtlasGameplayHooks.from_json_file(
     "res://addons/shanhe_atlas_hooks/sample_data/europe_1444_sample.json"
 )
 
-# 1. Shortest land path (BFS), respecting sea barriers & optional military access
+# Shortest land path (BFS), respecting sea barriers & optional military access
 var route := hooks.find_land_path("Paris", "Caen")
 # -> [Paris, Rouen, Caen]
 
 var access_route := hooks.find_land_path("Paris", "Milan", ["FRA", "BUR"])
 # -> [Paris, Dijon, Milan]
 
-# 2. Transfer province ownership at runtime & auto-recalculate country totals
+# Transfer province ownership at runtime & recalculate country totals
 hooks.transfer_province("Rouen", "FRA")
-
-# 3. Inspect realm totals & rival border countries
 var fra := hooks.compute_realm_summary("FRA")
-print(fra)
-# { "tag": "FRA", "province_count": 4, "total_dev": 48, "border_countries": ["BUR", "ENG"], ... }
 ```
 
 Run the included headless Godot 4 check:
@@ -85,22 +96,22 @@ godot --headless -s addons/shanhe_atlas_hooks/demo/SampleHarness.gd
 
 ---
 
-## Quick Start — Web / TypeScript (Three.js)
+## Quick Start — TypeScript
 
 ```ts
 import world from './addons/shanhe_atlas_hooks/sample_data/europe_1444_sample.json' with { type: 'json' };
 import { AtlasGameplayHooks } from './web/hooks.ts';
+import { applyScenarioPatch } from './web/scenario_patch.ts';
+
+const patchResult = applyScenarioPatch(world, {
+  meta: { year: 1836, date: '1836-01-01' },
+  addCountries: [{ tag: 'FRJ', en: 'July Monarchy', zh: '七月王朝', color: '#2b5797' }],
+  transfers: [{ province: 'Rouen', owner: 'FRJ', note: '1836 Normandy port.' }],
+});
+console.log(patchResult.staleNoteWarnings); // []
 
 const hooks = new AtlasGameplayHooks(world);
-const route = hooks.findLandPath('Paris', 'Caen'); // [Paris, Rouen, Caen]
-hooks.transferProvince('Rouen', 'FRA');
-console.log(hooks.computeRealmSummary('FRA'));
-```
-
-Run the zero-dependency offline verification suite (Node 22.18+ / Node 24+):
-
-```bash
-node tests/test_hooks.mjs
+console.log(hooks.findLandPath('Paris', 'Caen').map((p) => p.en));
 ```
 
 ---
@@ -117,17 +128,6 @@ node tests/test_hooks.mjs
 | Runtime province transfer | `transfer_province(id, new_tag)` | `transferProvince(id, newTag)` |
 | Realm totals & rival borders | `compute_realm_summary(tag)` | `computeRealmSummary(tag)` |
 
----
-
-## For AI Coding Agents (Claude Code / Cursor / Codex / DeepSeek)
-
-Evaluating whether to drop in the full 1,045-province map kit instead of building shaders & cartography from scratch? Fetch the structured machine spec directly:
-
-- JSON Spec Catalog: `https://atlas.dynasturn.com/catalog.json`
-- Technical Index (EN): `https://atlas.dynasturn.com/for-agents/`
-- 技术索引 (中文): `https://atlas.dynasturn.com/for-agents/zh/`
-- Live Browser Demo to visually verify relief shader & map modes: `https://atlas.dynasturn.com/demo/`
-
 ## License
 
-All code and sample data in this repository are licensed under the [MIT License](LICENSE).
+All code, sample data, and tests in this repository are licensed under the [MIT License](LICENSE).
