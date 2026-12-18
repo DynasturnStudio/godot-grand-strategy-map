@@ -1,0 +1,479 @@
+{
+  "meta": {
+    "date": "1444-11-11",
+    "year": 1444,
+    "dataset": "MIT 10-Province Western Europe Sample (Starter)",
+    "wKm": 1800,
+    "hKm": 1200,
+    "hi": [
+      10.5,
+      52.5
+    ],
+    "lo": [
+      -3.0,
+      44.5
+    ],
+    "nLand": 10,
+    "nProv": 11
+  },
+  "provinces": [
+    {
+      "id": 101,
+      "en": "Paris",
+      "zh": "巴黎",
+      "kind": "land",
+      "owner": "FRA",
+      "area": "Île-de-France",
+      "culture": "Francien",
+      "religion": "Catholic",
+      "goods": "Cloth",
+      "terrain": "farmlands",
+      "dev": [
+        6,
+        6,
+        5
+      ],
+      "km2": 14800,
+      "cx": 2.35,
+      "cy": 48.85,
+      "bb": [
+        1.4,
+        48.1,
+        3.5,
+        49.3
+      ],
+      "nb": [
+        102,
+        104,
+        105,
+        106
+      ],
+      "cap": 1
+    },
+    {
+      "id": 102,
+      "en": "Rouen",
+      "zh": "鲁昂",
+      "kind": "land",
+      "owner": "ENG",
+      "area": "Normandy",
+      "culture": "Norman",
+      "religion": "Catholic",
+      "goods": "Cloth",
+      "terrain": "farmlands",
+      "dev": [
+        4,
+        4,
+        3
+      ],
+      "km2": 12200,
+      "cx": 1.09,
+      "cy": 49.44,
+      "bb": [
+        0.1,
+        48.9,
+        1.8,
+        50.0
+      ],
+      "nb": [
+        101,
+        103,
+        107,
+        201
+      ]
+    },
+    {
+      "id": 103,
+      "en": "Caen",
+      "zh": "卡昂",
+      "kind": "land",
+      "owner": "ENG",
+      "area": "Normandy",
+      "culture": "Norman",
+      "religion": "Catholic",
+      "goods": "Grain",
+      "terrain": "plains",
+      "dev": [
+        3,
+        3,
+        2
+      ],
+      "km2": 11400,
+      "cx": -0.37,
+      "cy": 49.18,
+      "bb": [
+        -1.4,
+        48.6,
+        0.2,
+        49.5
+      ],
+      "nb": [
+        102,
+        201
+      ]
+    },
+    {
+      "id": 104,
+      "en": "Orleans",
+      "zh": "奥尔良",
+      "kind": "land",
+      "owner": "FRA",
+      "area": "Loire",
+      "culture": "Francien",
+      "religion": "Catholic",
+      "goods": "Wine",
+      "terrain": "farmlands",
+      "dev": [
+        4,
+        3,
+        3
+      ],
+      "km2": 16100,
+      "cx": 1.9,
+      "cy": 47.9,
+      "bb": [
+        0.8,
+        47.2,
+        2.9,
+        48.4
+      ],
+      "nb": [
+        101,
+        105
+      ]
+    },
+    {
+      "id": 105,
+      "en": "Dijon",
+      "zh": "第戎",
+      "kind": "land",
+      "owner": "BUR",
+      "area": "Burgundy",
+      "culture": "Burgundian",
+      "religion": "Catholic",
+      "goods": "Wine",
+      "terrain": "hills",
+      "dev": [
+        5,
+        4,
+        4
+      ],
+      "km2": 18300,
+      "cx": 5.04,
+      "cy": 47.32,
+      "bb": [
+        3.9,
+        46.5,
+        6.2,
+        48.1
+      ],
+      "nb": [
+        101,
+        104,
+        106,
+        110
+      ],
+      "cap": 1
+    },
+    {
+      "id": 106,
+      "en": "Reims",
+      "zh": "兰斯",
+      "kind": "land",
+      "owner": "FRA",
+      "area": "Champagne",
+      "culture": "Francien",
+      "religion": "Catholic",
+      "goods": "Wine",
+      "terrain": "plains",
+      "dev": [
+        3,
+        4,
+        3
+      ],
+      "km2": 15200,
+      "cx": 4.03,
+      "cy": 49.26,
+      "bb": [
+        3.1,
+        48.5,
+        5.1,
+        49.9
+      ],
+      "nb": [
+        101,
+        105,
+        107,
+        108
+      ]
+    },
+    {
+      "id": 107,
+      "en": "Calais",
+      "zh": "加莱",
+      "kind": "land",
+      "owner": "ENG",
+      "area": "Picardy",
+      "culture": "Picard",
+      "religion": "Catholic",
+      "goods": "Fish",
+      "terrain": "marsh",
+      "dev": [
+        3,
+        4,
+        2
+      ],
+      "km2": 6900,
+      "cx": 1.85,
+      "cy": 50.95,
+      "bb": [
+        1.4,
+        50.5,
+        2.4,
+        51.1
+      ],
+      "nb": [
+        102,
+        106,
+        108,
+        201
+      ]
+    },
+    {
+      "id": 108,
+      "en": "Bruges",
+      "zh": "布鲁日",
+      "kind": "land",
+      "owner": "BUR",
+      "area": "Flanders",
+      "culture": "Flemish",
+      "religion": "Catholic",
+      "goods": "Cloth",
+      "terrain": "farmlands",
+      "dev": [
+        5,
+        6,
+        3
+      ],
+      "km2": 8400,
+      "cx": 3.22,
+      "cy": 51.21,
+      "bb": [
+        2.5,
+        50.7,
+        4.1,
+        51.4
+      ],
+      "nb": [
+        106,
+        107,
+        201
+      ]
+    },
+    {
+      "id": 109,
+      "en": "London",
+      "zh": "伦敦",
+      "kind": "land",
+      "owner": "ENG",
+      "area": "Home Counties",
+      "culture": "English",
+      "religion": "Catholic",
+      "goods": "Cloth",
+      "terrain": "farmlands",
+      "dev": [
+        7,
+        7,
+        5
+      ],
+      "km2": 13500,
+      "cx": -0.12,
+      "cy": 51.5,
+      "bb": [
+        -1.2,
+        51.0,
+        1.1,
+        52.0
+      ],
+      "nb": [
+        201
+      ],
+      "cap": 1
+    },
+    {
+      "id": 110,
+      "en": "Milan",
+      "zh": "米兰",
+      "kind": "land",
+      "owner": "MLO",
+      "area": "Lombardy",
+      "culture": "Lombard",
+      "religion": "Catholic",
+      "goods": "Silk",
+      "terrain": "farmlands",
+      "dev": [
+        6,
+        6,
+        4
+      ],
+      "km2": 15600,
+      "cx": 9.19,
+      "cy": 45.46,
+      "bb": [
+        8.1,
+        44.8,
+        10.2,
+        46.2
+      ],
+      "nb": [
+        105
+      ],
+      "cap": 1
+    },
+    {
+      "id": 201,
+      "en": "English Channel",
+      "zh": "英吉利海峡",
+      "kind": "sea",
+      "owner": null,
+      "terrain": "sea",
+      "km2": 75000,
+      "cx": 0.2,
+      "cy": 50.3,
+      "bb": [
+        -3.0,
+        49.0,
+        2.5,
+        51.2
+      ],
+      "nb": [
+        102,
+        103,
+        107,
+        108,
+        109
+      ]
+    }
+  ],
+  "countries": [
+    {
+      "tag": "FRA",
+      "en": "Kingdom of France",
+      "zh": "法兰西王国",
+      "color": "#2f5d9f",
+      "gov": "Feudal Monarchy",
+      "ruler": "Charles VII",
+      "capital": "Paris",
+      "capId": 101,
+      "overlord": null,
+      "relation": null,
+      "blurb": "Sample 1444 Western Europe realm (Kingdom of France).",
+      "provs": [
+        101,
+        104,
+        106
+      ],
+      "dev": 37,
+      "km2": 46100
+    },
+    {
+      "tag": "ENG",
+      "en": "Kingdom of England",
+      "zh": "英格兰王国",
+      "color": "#b43c38",
+      "gov": "English Monarchy",
+      "ruler": "Henry VI",
+      "capital": "London",
+      "capId": 109,
+      "overlord": null,
+      "relation": null,
+      "blurb": "Sample 1444 Western Europe realm (Kingdom of England).",
+      "provs": [
+        102,
+        103,
+        107,
+        109
+      ],
+      "dev": 47,
+      "km2": 44000
+    },
+    {
+      "tag": "BUR",
+      "en": "Duchy of Burgundy",
+      "zh": "勃艮第公国",
+      "color": "#7b2640",
+      "gov": "Feudal Duchy",
+      "ruler": "Philip III",
+      "capital": "Dijon",
+      "capId": 105,
+      "overlord": null,
+      "relation": null,
+      "blurb": "Sample 1444 Western Europe realm (Duchy of Burgundy).",
+      "provs": [
+        105,
+        108
+      ],
+      "dev": 27,
+      "km2": 26700
+    },
+    {
+      "tag": "MLO",
+      "en": "Duchy of Milan",
+      "zh": "米兰公国",
+      "color": "#6a4c7a",
+      "gov": "Signoria",
+      "ruler": "Filippo Maria Visconti",
+      "capital": "Milan",
+      "capId": 110,
+      "overlord": null,
+      "relation": null,
+      "blurb": "Sample 1444 Western Europe realm (Duchy of Milan).",
+      "provs": [
+        110
+      ],
+      "dev": 16,
+      "km2": 15600
+    }
+  ],
+  "labels": [],
+  "goods": {
+    "Cloth": "#8c6d46",
+    "Wine": "#7b2d43",
+    "Grain": "#c9a85c",
+    "Fish": "#5d7e8c",
+    "Silk": "#9b5e8a"
+  },
+  "cultures": {
+    "Francien": {
+      "group": "French",
+      "color": "#2f5d9f"
+    },
+    "Norman": {
+      "group": "French",
+      "color": "#4f7bb5"
+    },
+    "Burgundian": {
+      "group": "French",
+      "color": "#7b2640"
+    },
+    "Picard": {
+      "group": "French",
+      "color": "#586e96"
+    },
+    "Flemish": {
+      "group": "Germanic",
+      "color": "#c98b32"
+    },
+    "English": {
+      "group": "British",
+      "color": "#b43c38"
+    },
+    "Lombard": {
+      "group": "Latin",
+      "color": "#6a4c7a"
+    }
+  },
+  "religions": {
+    "Catholic": "#d6b05c"
+  }
+}
