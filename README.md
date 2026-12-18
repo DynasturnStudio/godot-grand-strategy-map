@@ -20,6 +20,7 @@
 | Resource | Link |
 | --- | --- |
 | **Free Browser WebGL2 Demo (1,045 provinces, 6 map modes)** | https://atlas.dynasturn.com/demo/ |
+| **Engineering Devlogs (EN / 中文开发日志)** | https://atlas.dynasturn.com/devlog/ · https://atlas.dynasturn.com/devlog/zh/ |
 | **32-Second Real Engine Footage (YouTube HD)** | https://www.youtube.com/watch?v=Wf7H8ew99_4 |
 | **Technical Reference, File Inventory & Known Boundaries** | https://atlas.dynasturn.com/for-agents/ · [`catalog.json`](https://atlas.dynasturn.com/catalog.json) |
 | **Full Dual-Engine Kit (itch.io · $9.90 one-time)** | https://dynasturn.itch.io/shanhe-atlas |
