@@ -1,4 +1,4 @@
-# Grand Strategy Map Gameplay Hooks for Godot 4 & TypeScript
+﻿# Grand Strategy Map Gameplay Hooks for Godot 4 & TypeScript
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-d4af66.svg)](LICENSE)
 [![Engine: Godot 4](https://img.shields.io/badge/Godot-4.x%20(Forward%2B)-478cbf.svg)](addons/shanhe_atlas_hooks/plugin.cfg)
